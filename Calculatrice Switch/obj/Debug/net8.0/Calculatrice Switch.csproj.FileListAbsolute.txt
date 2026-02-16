@@ -1,0 +1,15 @@
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\bin\Debug\net8.0\Calculatrice Switch.exe
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\bin\Debug\net8.0\Calculatrice Switch.deps.json
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\bin\Debug\net8.0\Calculatrice Switch.runtimeconfig.json
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\bin\Debug\net8.0\Calculatrice Switch.dll
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\bin\Debug\net8.0\Calculatrice Switch.pdb
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\obj\Debug\net8.0\Calculatrice Switch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\obj\Debug\net8.0\Calculatrice Switch.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\obj\Debug\net8.0\Calculatrice Switch.AssemblyInfo.cs
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\obj\Debug\net8.0\Calculatrice Switch.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\obj\Debug\net8.0\Calculatrice Switch.sourcelink.json
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\obj\Debug\net8.0\Calculatrice Switch.dll
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\obj\Debug\net8.0\refint\Calculatrice Switch.dll
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\obj\Debug\net8.0\Calculatrice Switch.pdb
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\obj\Debug\net8.0\Calculatrice Switch.genruntimeconfig.cache
+C:\Users\HP\Desktop\STUDY\C# .NET\Calculatrice Switch\Calculatrice Switch\obj\Debug\net8.0\ref\Calculatrice Switch.dll
